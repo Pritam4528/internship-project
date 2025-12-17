@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f9fafb;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:white;
+}
+
+.logo{
+    color:#4f46e5;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:25px;
+    align-items:center;
+}
+
+.nav-links li{
+    cursor:pointer;
+}
+
+.nav-links .btn{
+    background:#4f46e5;
+    color:white;
+    padding:8px 18px;
+    border-radius:6px;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 40px;
+    background:#eef2ff;
+}
+
+.hero-text{
+    max-width:500px;
+}
+
+.hero-text h1{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+    color:#444;
+}
+
+.hero-text button{
+    padding:10px 22px;
+    border:none;
+    border-radius:6px;
+    background:#4f46e5;
+    color:white;
+    cursor:pointer;
+}
+
+.hero-img .image-box{
+    width:320px;
+    height:220px;
+    background:white;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#999;
+}
+
+/* Services */
+.services{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.service-cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:240px;
+    border-radius:10px;
+}
+
+/* Why */
+.why{
+    background:white;
+    padding:50px 40px;
+    text-align:center;
+}
+
+.why ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.why li{
+    margin:8px 0;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#4f46e5;
+    color:white;
+}
